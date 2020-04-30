@@ -1,6 +1,6 @@
 ## Problem description
 
-On some configurations, short MP3 files (typically under a second in length) do not play fully when loaded in the Sound registry or a Sound component. The following two mutually exclusive approaches have been known to alleviate the issue.
+On some configurations, short MP3 files (typically under a second in length) do not play fully when loaded in the Sound registry or a Sound component. The following two approaches have been known to alleviate the issue.
 
 ### Install a 32-bit `gstreamer` library to handle MP3.
 
