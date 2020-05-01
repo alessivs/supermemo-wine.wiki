@@ -15,8 +15,8 @@ In **Arch Linux**, install the package [`lib32-gst-plugins-good`](https://www.ar
 
 ### Install native DLLs provided by the Winetricks verb `quartz`.
 
-Perform this in the same Wine prefix for SuperMemo.
+This approach overrides _builtin_ DLLs (i.e. shipped with Wine) routing audio with _native_ DLLs (i.e. provided by Windows components or applications). Run the following command in the same Wine prefix for SuperMemo:
 
 `env WINEPREFIX=[path to wine prefix] winetricks quartz`
 
-**Hypothesis**. Even with the proper GST library, the MCI drivers provided by Wine have trouble with sub-second MP3 playback. The problem may lie [around here](https://source.winehq.org/git/wine.git/blob/master:/dlls/mciqtz32/mciqtz.c).
+**Hypothesis**. Even with the proper GST library, the MCI drivers provided by Wine have trouble with sub-second MP3 playback, particularly when seeking. The problem may lie [around here](https://source.winehq.org/git/wine.git/blob/master:/dlls/mciqtz32/mciqtz.c).
