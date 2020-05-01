@@ -13,7 +13,7 @@ Do not alter the Wine prefix in any way.
 
 In **Arch Linux**, install the package [`lib32-gst-plugins-good`](https://www.archlinux.org/packages/multilib/x86_64/lib32-gst-plugins-good/). This provides `/usr/lib32/gstreamer-1.0/libgstmpg123.so` which takes charge of decoding the MP3.
 
-### Install native DLLs provided by the Winetricks verbs `quartz`.
+### Install native DLLs provided by the Winetricks verb `quartz`.
 
 Perform this in the same Wine prefix for SuperMemo.
 
