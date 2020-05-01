@@ -2,7 +2,7 @@ Welcome to the wiki.
 
 ## Tips
 
-+ [[Using alternative Wine installations]], or _"I want to use `wine-stable` for SuperMemo; `wine-staging` for my apps and games._
++ [[Using alternative Wine installations]], or _"I want to use `wine-stable` for SuperMemo; `wine-staging` for my apps and games."_
 
 ## Troubleshooting
 
