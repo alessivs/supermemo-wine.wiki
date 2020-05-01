@@ -14,7 +14,7 @@ In **Arch Linux**, install the package [`lib32-gst-plugins-good`](https://www.ar
 
 ### Install native DLLs provided by the Winetricks verbs `quartz` and `devenum`.
 
-Perform this after installing SuperMemo, on the same Wine prefix.
+Perform this in the same Wine prefix for SuperMemo.
 
 `env WINEPREFIX=[path to wine prefix] winetricks devenum quartz`
 
