@@ -1,4 +1,4 @@
-`supermemo-wine`, since v20200501.0.0 (May 1st, 2020) supports a custom `WINE` environment variable. This support is embedded in all the `.verb` files. Please re-download as needed.
+The **standalone Winetricks verbs**, since v20200501.0.0 (May 1st, 2020), support a custom `WINE` environment variable. This support is embedded in all the `.verb` files. Please re-download as needed.
 
 The `WINE` environment variable allows specifying the path to the `wine` executable.
 
